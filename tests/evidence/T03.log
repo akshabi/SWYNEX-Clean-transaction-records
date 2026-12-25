@@ -1,0 +1,14 @@
+input=tests/inputs/synthetic-violation.csv
+exit_code=0
+input_rows=2
+exact_duplicates_removed=0
+rows_after_dedup=2
+quarantined=2
+  invalid date=1
+  quantity not a positive integer=1
+accepted=0
+returned_in_accepted=0
+categories_standardised=0
+conflicting_order_ids=0
+non_returned_sales_total=0.00
+reconciled=True

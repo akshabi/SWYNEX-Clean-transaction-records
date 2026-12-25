@@ -1,0 +1,51 @@
+source_line,order_id,action,reason
+6,ORD-0164,standardised,category 'home ' -> 'Home'
+38,ORD-0149,quarantined,missing unit_price
+61,ORD-0004,removed,exact duplicate
+70,ORD-0141,standardised,category 'home ' -> 'Home'
+78,ORD-0018,quarantined,invalid date
+85,ORD-0137,quarantined,invalid date
+90,ORD-0002,quarantined,missing unit_price
+103,ORD-0065,quarantined,missing unit_price
+113,ORD-0154,quarantined,invalid date
+123,ORD-0069,quarantined,invalid date
+135,ORD-0001,quarantined,invalid date
+138,ORD-0013,removed,exact duplicate
+139,ORD-0002,removed,exact duplicate
+147,ORD-0035,quarantined,invalid date
+165,ORD-0118,standardised,category 'office ' -> 'Office'
+189,ORD-0001,removed,exact duplicate
+200,ORD-0003,standardised,category 'electronics ' -> 'Electronics'
+205,ORD-0052,quarantined,invalid date
+208,ORD-0003,removed,exact duplicate
+220,ORD-0044,quarantined,missing unit_price
+229,ORD-0007,removed,exact duplicate
+235,ORD-0016,removed,exact duplicate
+241,ORD-0024,removed,exact duplicate
+258,ORD-0086,quarantined,invalid date; missing unit_price
+277,ORD-0011,removed,exact duplicate
+315,ORD-0012,removed,exact duplicate
+317,ORD-0009,removed,exact duplicate
+320,ORD-0026,standardised,category 'accessories ' -> 'Accessories'
+329,ORD-0008,removed,exact duplicate
+354,ORD-0103,quarantined,invalid date
+357,ORD-0019,removed,exact duplicate
+371,ORD-0128,quarantined,missing unit_price
+381,ORD-0049,standardised,category 'home ' -> 'Home'
+384,ORD-0018,removed,exact duplicate
+392,ORD-0107,quarantined,missing unit_price
+398,ORD-0072,standardised,category 'home ' -> 'Home'
+401,ORD-0022,removed,exact duplicate
+402,ORD-0021,removed,exact duplicate
+409,ORD-0120,quarantined,invalid date
+432,ORD-0006,removed,exact duplicate
+446,ORD-0023,quarantined,missing unit_price
+453,ORD-0025,removed,exact duplicate
+465,ORD-0005,removed,exact duplicate
+467,ORD-0014,removed,exact duplicate
+469,ORD-0023,removed,exact duplicate
+472,ORD-0010,removed,exact duplicate
+480,ORD-0020,removed,exact duplicate
+496,ORD-0095,standardised,category 'home ' -> 'Home'
+503,ORD-0015,removed,exact duplicate
+525,ORD-0017,removed,exact duplicate

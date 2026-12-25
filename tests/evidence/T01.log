@@ -1,0 +1,15 @@
+input=data/retail-sales-raw.csv
+exit_code=0
+input_rows=525
+exact_duplicates_removed=25
+rows_after_dedup=500
+quarantined=17
+  invalid date=9
+  invalid date; missing unit_price=1
+  missing unit_price=7
+accepted=483
+returned_in_accepted=39
+categories_standardised=8
+conflicting_order_ids=0
+non_returned_sales_total=699180.00
+reconciled=True
